@@ -7,7 +7,8 @@ I am a passionate **Full-Stack Developer** and **UI/UX Enthusiast** with a stron
 ### 🚀 About Me
 * 🎓 **Engineering Student** with a deep focus on Computer Science and DSA.
 * 💻 **Tech Stack:** Specialized in C, MATLAB, and Full-Stack Web Development.
-* 🛠️ **Current Projects:** <br>**Wavefy:** A music streaming platform powered by YouTube and Gemini APIs.
+* 🛠️ **Current Projects:**
+* **Wavefy:** A music streaming platform powered by YouTube and Gemini APIs.
     * **Unseen Miles:** A travel guide platform built for hackathons.
     * **Mission Learning:** A full-stack e-commerce solution for creative services.
     * **CamBridge:** A full-stack webcam app to stream phone camera to pc or any device having browser.
