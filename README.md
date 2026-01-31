@@ -19,10 +19,10 @@ I am a passionate **Full-Stack Developer** and **UI/UX Enthusiast** with a stron
 ---
 
 ### 🛠️ Languages and Tools
-- **Core:** `C`, `MATLAB`, `Data Structures & Algorithms`
+- **Core:** `C`, `MATLAB`,`Python`, `Data Structures & Algorithms`
 - **Frontend:** `HTML5`, `CSS3`, `JavaScript (ES6+)`, `Responsive Design`
 - **Backend/API:** `Node.js`, `Gemini API`, `YouTube API`
-- **Design:** `UI/UX`, `Glassmorphism`, `Apple-inspired Aesthetics`
+- **Design:** `UI/UX`, `Glassmorphism`, `ProfessionalAesthetics`
 
 ---
 
