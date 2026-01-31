@@ -10,7 +10,10 @@ I am a passionate **Full-Stack Developer** and **UI/UX Enthusiast** with a stron
 * 🛠️ **Current Projects:** * **Wavefy:** A music streaming platform powered by YouTube and Gemini APIs.
     * **Unseen Miles:** A travel guide platform built for hackathons.
     * **Mission Learning:** A full-stack e-commerce solution for creative services.
-* 🏆 **Hackathon Enthusiast:** Team Leader of *Blue_Sentinels* and active SIH participant.
+    * **CamBridge:** A full-stack webcam app to stream phone camera to pc or any device having browser.
+    * **Jal Drishti** A full stack app for farmers using google firebase for the SIH
+    * and many more loading....
+* 🏆 **Hackathon Enthusiast:** active SIH participant.
 * 🎨 **Design Interest:** Exploring Glassmorphism and modern UI/UX trends.
 
 ---
@@ -23,17 +26,9 @@ I am a passionate **Full-Stack Developer** and **UI/UX Enthusiast** with a stron
 
 ---
 
-### 📊 GitHub Stats
-<p align="left">
-<img src="https://github-readme-stats.vercel.app/api?username=diganta-pal&show_icons=true&theme=radical" alt="Diganta's Stats" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=diganta-pal&layout=compact&theme=radical" alt="Top Languages" />
-</p>
-
----
-
 ### 📬 Connect with Me
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/diganta-pal-33892b314/)
 [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:dp2005317@gmail.com)
 
 ---
-*“Code is like humor. When you have to explain it, it’s bad.”*
+
