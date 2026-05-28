@@ -38,15 +38,15 @@ I am a passionate **Full-Stack Developer** and **UI/UX Enthusiast** with a stron
 
 ## 🔭 Featured Projects
 
-| Project Name | Description | Key Technologies |
-| :--- | :--- | :--- |
-| **HONEST. AI** | A creative services marketplace featuring a modern white-to-red gradient aesthetic. | Full-Stack Web, UI/UX |
-| **ChronoEarth** | An interactive 3D historical globe featuring AI narration and reconstructions. | Next.js 15, Three.js, AI |
-| **Wavefy** | A dynamic music streaming platform. | YouTube API, Gemini API |
-| **Brain Battle 4.0** | A gaming and hacking themed interface with a Tier-1 Command Center aesthetic. | React, Frontend Web |
-| **Jal Drishti** | An application developed for farmers during the Smart India Hackathon. | Google Firebase |
-
-> *...and many more loading!*
+| Project Name | Description |
+| :--- | :--- |
+| [**Diganta Pal Portfolio**](https://www.digantapal.me/) | My professional portfolio showcasing full-stack development, 3D web technologies, and UI/UX design. |
+| [**HONEST. Visions**](https://honestvisions.vercel.app/) | A premium creative agency platform featuring modern, high-end visual aesthetics. |
+| [**HONEST. AI**](https://honest-ai-black.vercel.app/) | A creative services marketplace highlighting a signature white-to-red gradient design. |
+| [**CafeBucks**](https://cafebucks-three.vercel.app/) | A responsive web application delivering a modern digital cafe experience. |
+| [**RV Beauty**](https://rvbeauty.netlify.app/) | An elegant digital storefront and web platform for beauty and cosmetics. |
+| [**RJ Enterprise**](https://rjenterprise.org.in/) | A professional business website providing corporate services and company information. |
+| [**The Daily Edition**](https://the-daily-edition-tau.vercel.app/) | A dynamic digital publication and news platform. |
 
 ---
 
