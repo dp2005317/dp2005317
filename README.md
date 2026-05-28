@@ -1,30 +1,30 @@
 # 👋 Hi, I'm Diganta Pal
 
-**Full-Stack Developer | UI/UX Enthusiast | Problem Solver**
+**Full-Stack Developer | UI/UX Enthusiast | AI & 3D Web Developer**
 
-I am a passionate **Full-Stack Developer** and **UI/UX Enthusiast** with a strong foundation in Data Structures and Algorithms. I thrive on building clean, functional, and aesthetically pleasing digital experiences—ranging from high-performance C applications to modern, responsive web platforms.
+I am a passionate **Full-Stack Developer** and **UI/UX Enthusiast** with a strong foundation in Data Structures and Algorithms. I thrive on building clean, functional, and aesthetically pleasing digital experiences—ranging from high-performance C applications to modern, responsive web platforms utilizing 3D technologies and AI integrations.
 
 ---
 
 ## 🚀 About Me
 
-* 🎓 **Education:** Engineering Student with a deep focus on Computer Science and Data Structures & Algorithms.
-* 💻 **Tech Focus:** Specialized in C, MATLAB, and modern Full-Stack Web Development.
+* 🎓 **Education:** Pursuing a Bachelor of Engineering (B.E.) in Information Technology with a strong focus on Data Structures & Algorithms.
+* 💻 **Tech Focus:** Specialized in Full-Stack Web Development, Agentic AI integrations, and 3D web technologies.
 * 🏆 **Hackathons:** Enthusiastic problem solver and active Smart India Hackathon (SIH) participant.
-* 🎨 **Design Interests:** Exploring Glassmorphism, professional aesthetics, and modern UI/UX trends.
+* 🎨 **Design Interests:** Exploring Liquid Glass (glassmorphism), Apple-inspired professional aesthetics, and cinematic UI/UX trends.
 
 ---
 
 ## 🛠️ Languages and Tools
 
 ### Core & Scripting
-<img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white" /> <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" /> <img src="https://img.shields.io/badge/MATLAB-e16737?style=for-the-badge&logo=mathworks&logoColor=white" /> 
+<img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white" /> <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" /> <img src="https://img.shields.io/badge/MATLAB-e16737?style=for-the-badge" /> 
 
-### Frontend Development
-<img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" /> <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" /> <img src="https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E" /> 
+### Frontend & 3D Development
+<img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" /> <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" /> <img src="https://img.shields.io/badge/Three.js-000000?style=for-the-badge&logo=threedotjs&logoColor=white" /> <img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwindcss&logoColor=white" /> <img src="https://img.shields.io/badge/Framer_Motion-0055FF?style=for-the-badge&logo=framer&logoColor=white" />
 
 ### Backend & APIs
-<img src="https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=node.js&logoColor=white" /> <img src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=white" /> <img src="https://img.shields.io/badge/Gemini_API-8E75B2?style=for-the-badge&logo=googlebard&logoColor=white" /> <img src="https://img.shields.io/badge/YouTube_API-FF0000?style=for-the-badge&logo=youtube&logoColor=white" />
+<img src="https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=nodedotjs&logoColor=white" /> <img src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=white" /> <img src="https://img.shields.io/badge/Gemini_API-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white" /> 
 
 ---
 
@@ -32,11 +32,11 @@ I am a passionate **Full-Stack Developer** and **UI/UX Enthusiast** with a stron
 
 | Project Name | Description | Key Technologies |
 | :--- | :--- | :--- |
+| **HONEST. AI** | A creative services marketplace featuring a modern white-to-red gradient aesthetic. | Full-Stack Web, UI/UX |
+| **ChronoEarth** | An interactive 3D historical globe featuring AI narration and reconstructions. | Next.js 15, Three.js, AI |
 | **Wavefy** | A dynamic music streaming platform. | YouTube API, Gemini API |
-| **Unseen Miles** | A comprehensive travel guide platform built for hackathons. | Full-Stack Web |
-| **Mission Learning** | A complete e-commerce solution tailored for creative services. | Full-Stack Web |
-| **CamBridge** | A webcam app streaming phone cameras to any browser-enabled device. | Full-Stack Web |
-| **Jal Drishti** | An application developed for farmers during the SIH. | Google Firebase |
+| **Brain Battle 4.0** | A gaming and hacking themed interface with a Tier-1 Command Center aesthetic. | React, Frontend Web |
+| **Jal Drishti** | An application developed for farmers during the Smart India Hackathon. | Google Firebase |
 
 > *...and many more loading!*
 
