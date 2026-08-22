@@ -40,8 +40,8 @@ I engineer high-performance web applications, interactive visual tools, and scal
 
 | Project | Tech Stack | Description |
 | :--- | :--- | :--- |
-| **DrawArc** | Next.js, React, HTML5 Canvas, AI APIs | An intelligent system design platform inspired by Excalidraw that leverages AI to automatically generate and render architectural diagrams and system schematics. |
-| **CareerMap** | Next.js, Tailwind CSS, REST APIs | Intelligent career roadmap and skill-progression platform designed to guide student development pathways. |
+| [**DrawArc**](https://drawarc.vercel.app/) | Next.js, React, HTML5 Canvas, AI APIs | An intelligent system design platform inspired by Excalidraw that leverages AI to automatically generate and render architectural diagrams and system schematics. |
+| [**CareerMap AI**](https://careermap-ai.vercel.app/) | Next.js, Tailwind CSS, REST APIs | Intelligent career roadmap and skill-progression platform designed to guide student development pathways using AI insights. |
 | [**HONEST. AI**](https://honest-ai-black.vercel.app/) | Next.js, Tailwind CSS, Gemini API | AI-powered creative platform with structured service workflows and a minimalist design system. |
 | [**HONEST. Visions**](https://honestvisions.vercel.app/) | Next.js, Framer Motion, Tailwind CSS | Agency platform with fluid micro-interactions, clean layout architecture, and high-contrast styling. |
 | [**Personal Portfolio**](https://www.digantapal.me/) | React, Three.js, Tailwind CSS | Interactive engineering showcase featuring custom 3D elements and responsive components. |
