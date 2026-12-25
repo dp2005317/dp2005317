@@ -6,16 +6,16 @@ I engineer high-performance web applications, interactive visual tools, and scal
 
 ---
 
-## 🚀 About Me
+## About Me
 
-* 🎓 **Academics:** Pursuing a Bachelor of Engineering (B.E.) in Information Technology with a focus on core software engineering and algorithms.
-* 💻 **Specializations:** Scalable Full-Stack Web Development, Interactive Visual Tools, and Modern Web Applications.
-* 🏆 **Competitions:** Active hackathon participant and technical problem solver (Smart India Hackathon).
-* 🎨 **Design Philosophy:** Minimalist, typography-driven layouts, solid-contrast surfaces, and fluid micro-interactions.
+*  **Academics:** Pursuing a Bachelor of Engineering (B.E.) in Information Technology with a focus on core software engineering and algorithms.
+*  **Specializations:** Scalable Full-Stack Web Development, Interactive Visual Tools, and Modern Web Applications.
+*  **Competitions:** Active hackathon participant and technical problem solver (Smart India Hackathon).
+*  **Design Philosophy:** Minimalist, typography-driven layouts, solid-contrast surfaces, and fluid micro-interactions.
 
 ---
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 ### Core & Systems
 ### Core & Systems
